@@ -29,11 +29,11 @@ if (isset($_SESSION['usuario_id'])) {
                     <form action="processar_login.php" method="POST">
                         <div class="mb-3">
                             <label class="form-label">E-mail</label>
-                            <input type="email" name="email" class="form-control" value=" " required>
+                            <input type="email" name="email" class="form-control" value="" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">Senha</label>
-                            <input type="password" name="senha" class="form-control" value=" " required>
+                            <input type="password" name="senha" class="form-control" value="" required>
                         </div>
                         <button type="submit" class="btn btn-primary w-100">Entrar</button>
                     </form>

@@ -17,6 +17,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav me-auto">
                 <li class="nav-item"><a class="nav-link" href="/PROJETO-A3/index.php">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="/PROJETO-A3/pets/index.php">Pets</a></li>
                 <li class="nav-item"><a class="nav-link" href="/PROJETO-A3/consultas/index.php">Consultas</a></li>
                 <li class="nav-item"><a class="nav-link" href="/PROJETO-A3/relatorios/gerar_pdf.php" target="_blank">Relatório PDF</a></li>
             </ul>
